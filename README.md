@@ -1,10 +1,10 @@
 # files_fulltextsearch_mail
 
-Parse your mail before index
+Add indexing of .eml files including body and header for Nextcloud 31.0.9
 
 ### Installation / Setup
 
-you need NC15 and php-mailparser
+you need Nextcloud 31 and php-mailparser
 
->     $ make composer
+
 
